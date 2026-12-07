@@ -5,12 +5,12 @@
 # ============================================================
 
 # GitHub Repository Settings
-github_owner: Shivanshvyas1729
-github_repo: My_personal_portfolio
+github_owner: Vishalsharma9887
+github_repo: My_personal_portfolio__
 github_branch: main
 
 # CMS Settings
 cms:
-  owner: Shivanshvyas1729
-  repo: My_personal_portfolio
+  owner: Vishalsharma9887
+  repo: My_personal_portfolio__
   branch: main

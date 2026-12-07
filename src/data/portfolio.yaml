@@ -58,7 +58,7 @@ settings:
   introStyle: "namaste"
   introPrimaryText: "नमस्ते"
   introSubtitle: "Namaste"
-  introTagline: "Shivansh Vyas · AI Engineering"
+  introTagline: "Vishal Sharma · Data Science & ML"
   introDuration: 1700
   sharpLightThicknessDark: 1.5
   sharpLightSpeedDark: 7.1
@@ -90,7 +90,7 @@ settings:
   themeAutoSwapAnchor: "2026-12-06T09:46:07.396Z"
   heroLayout: "blob-reveal"
   heroBackgroundEffect: "liquid-ether"
-  heroSecondaryImage: "https://res.cloudinary.com/dnw73uesc/image/upload/v1796551654/20250908_155932._x19dxm.jpg"
+  heroSecondaryImage: ""
   projectsLayout: "horizontal-rail"
   timelineLayout: "dock-magnifier"
   aboutLayout: "editorial"
@@ -101,29 +101,23 @@ settings:
 
 # region PERSONAL
 personal:
-  name: "Shivansh Vyas"
-  title: "Data Scientist | AI Engineer"
-  email: "shivanshvyas1729@gmail.com"
+  name: "Vishal Sharma"
+  title: "Data Scientist | ML Engineer | AI Developer"
+  email: "vishalsharmaa604@gmail.com"
   phone: ""
-  linkedin: "https://linkedin.com/in/shivanshvyas"
-  github: "https://github.com/Shivanshvyas1729"
-  location: "Bhilwara, Rajasthan, India"
-  profileImage:
-    type: "url"
-    value: "https://local.image/img_1779366595711_208.webp#filename=Gemini_Generated_Image_9jfuyy9jfuyy9jfu_1779366595711.webp"
-    position: "center"
-    publicId: image_7_xrrid7
-    secureUrl: https://res.cloudinary.com/dnw73uesc/image/upload/v1779443469/image_7_xrrid7.webp
-    resourceType: image
+  linkedin: "https://www.linkedin.com/in/vishallsharmaa"
+  github: "https://github.com/Vishalsharma9887"
+  location: "India"
+  profileImage: ""
 # endregion
 
 # region HERO
 hero:
   headline:
-    - Building End-to-End
-    - AI & Voice Systems
-    - Built for Production
-  description: "I design and deploy low-latency voice agents, retrieval-augmented generation pipelines, and scalable FastAPI services."
+    - Turning Data Into
+    - Intelligent ML
+    - Production Systems
+  description: "Data Scientist & ML Engineer specializing in machine learning pipelines, deep learning models, and scalable AI applications."
   ctas:
     - label: View Projects
       link: "#projects"
@@ -133,33 +127,23 @@ hero:
 
 # region STATS
 stats:
-  projectsCount: 6
-  experienceCount: 1
+  projectsCount: 0
+  experienceCount: 0
 # endregion
 
 # region ABOUT
 about:
-  description: "Final-year B.Tech CS (IoT) student at MLVIT, focused on developing impactful end-to-end solutions. Associated with TILS Edu, currently advancing in AI/ML through PW Skills Data Science and mentorship from Krish Naik. Continuously learning and open to constructive feedback"
+  description: "Data Scientist and Machine Learning Engineer focused on building end-to-end predictive models, intelligent automation, and production-ready AI applications."
 
-  certifications:
-    - "Data Science with Generative AI – PW Skills"
-    - "Advanced Data Science Programs – Krish Naik"
-    - "Machine Learning Learning Plan Certification – Amazon Web Services"
-    - "Open Source Conference (OSSC 2025) Participation – The Linux Foundation"
-    - "Bharatiya Antariksh Hackathon 2025 – Certificate of Acknowledgement by Indian Space Research Organisation"
+  certifications: []
 # endregion
 
 # region EDUCATION
-education:
-  - degree: "B.Tech in Computer Science (iot)"
-    institution: "MLV Textile & Engineering College, Bhilwara"
-    year: "2023 – 2027"
-    description: "Specializing in Data Science & AI Engineering"
+education: []
+# endregion
 
-  - degree: "Senior Secondary (Class XII) – 79%"
-    institution: "Rajendra Marg Senior Secondary School, Bhilwara"
-    year: "2023"
-    description: "Science & Mathematics"
+# region EXPERIENCE
+experience: []
 # endregion
 
 # region SKILLS
@@ -256,10 +240,7 @@ services:
 
 # region RESUME
 resume:
-  url: "https://drive.google.com/file/d/1LAb7qi7HABGXJCK47rMIF4hp6YMyVoRZ/view?usp=sharing"
-  categories:
-    - name: AI Engineer
-      url: https://drive.google.com/file/d/1LAb7qi7HABGXJCK47rMIF4hp6YMyVoRZ/view?usp=sharing
-      visible: true
+  url: ""
+  categories: []
 
 # endregion
